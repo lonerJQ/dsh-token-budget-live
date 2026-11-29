@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Token budget">
+  <defs>
+    <linearGradient id="budgetBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f8ef7"/>
+      <stop offset="1" stop-color="#1b3a8f"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#budgetBg)"/>
+  <path d="M32 15.5a16.5 16.5 0 1 1-11.67 4.83" fill="none" stroke="#ffffff" stroke-width="4"
+        stroke-linecap="round" opacity="0.95"/>
+  <path d="M32 23.5v9.2l6.2 3.9" fill="none" stroke="#ffffff" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="32.6" r="2.6" fill="#ffffff"/>
+</svg>

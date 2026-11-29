@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token budget",
+    "description": "Shows token spend and money cost in a strip under the composer, plus account balance, daily and monthly budgets and per-workspace, per-session and per-model statistics. Each request is priced at the peak or off-peak rate that applied when it ran.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

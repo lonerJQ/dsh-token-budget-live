@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token 预算",
+    "description": "在输入框下方显示实时 token 用量与对应花费、账户余额、每日与每月预算，并按工作区、会话和模型统计用量；每条请求按发生时的峰谷价计价。",
+    "detail": "docs/DETAIL.md"
+  }
+}

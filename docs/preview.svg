@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A status strip under a composer, above an open panel with a bar chart of spend">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2530"/>
+      <stop offset="1" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="focus" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f8ef7"/>
+      <stop offset="1" stop-color="#7a5cf0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="300" rx="16" fill="url(#bg)"/>
+  <rect x="32" y="34" width="576" height="52" rx="14" fill="#22303f" stroke="#39516b"/>
+  <circle cx="54" cy="60" r="5" fill="#3ecf8e"/>
+  <rect x="68" y="52" width="62" height="16" rx="8" fill="#2b4257"/>
+  <rect x="144" y="52" width="86" height="16" rx="8" fill="#2b4257"/>
+  <rect x="238" y="52" width="104" height="16" rx="8" fill="#2b4257"/>
+  <rect x="350" y="52" width="90" height="16" rx="8" fill="#2b4257"/>
+  <rect x="448" y="52" width="84" height="16" rx="8" fill="#2b4257"/>
+  <rect x="542" y="52" width="14" height="14" rx="4" fill="#4f8ef7"/>
+  <rect x="474" y="104" width="134" height="162" rx="16" fill="#1a2431" stroke="#39516b"/>
+  <rect x="490" y="120" width="50" height="10" rx="5" fill="#39516b"/>
+  <rect x="490" y="138" width="78" height="10" rx="5" fill="#2b4257"/>
+  <rect x="490" y="164" width="102" height="8" rx="4" fill="#2b4257"/>
+  <rect x="490" y="178" width="86" height="8" rx="4" fill="#2b4257"/>
+  <rect x="490" y="192" width="94" height="8" rx="4" fill="#2b4257"/>
+  <rect x="490" y="226" width="42" height="12" rx="6" fill="#3ecf8e"/>
+  <rect x="196" y="104" width="262" height="162" rx="16" fill="#1a2431" stroke="#39516b"/>
+  <rect x="212" y="120" width="70" height="10" rx="5" fill="#39516b"/>
+  <rect x="212" y="138" width="120" height="8" rx="4" fill="#2b4257"/>
+  <rect x="212" y="160" width="22" height="52" rx="6" fill="#2b4257"/>
+  <rect x="244" y="146" width="22" height="66" rx="6" fill="#2b4257"/>
+  <rect x="276" y="172" width="22" height="40" rx="6" fill="#2b4257"/>
+  <rect x="308" y="136" width="22" height="76" rx="6" fill="url(#focus)"/>
+  <rect x="340" y="182" width="22" height="30" rx="6" fill="#2b4257"/>
+  <rect x="372" y="166" width="22" height="46" rx="6" fill="#2b4257"/>
+  <rect x="404" y="156" width="22" height="56" rx="6" fill="#2b4257"/>
+  <rect x="212" y="228" width="54" height="10" rx="5" fill="#39516b"/>
+  <rect x="212" y="246" width="34" height="10" rx="5" fill="#2b4257"/>
+  <path d="M32 74 v47 q0 12 12 12 h6" fill="none" stroke="#39516b" stroke-dasharray="4 5"/>
+</svg>

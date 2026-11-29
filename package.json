@@ -1,0 +1,50 @@
+{
+  "name": "dsh-token-budget-live",
+  "version": "1.1.0",
+  "description": "Shows token spend and money cost in a strip under the composer, plus account balance, daily and monthly budgets and per-workspace, per-session and per-model usage in DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lonerJQ/dsh-token-budget-live.git"
+  },
+  "homepage": "https://github.com/lonerJQ/dsh-token-budget-live#readme",
+  "bugs": {
+    "url": "https://github.com/lonerJQ/dsh-token-budget-live/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "token",
+    "budget",
+    "usage",
+    "cost"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "vendor/**",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
