@@ -18,10 +18,6 @@ DeepSeek Harness 插件：在输入框下方显示实时 token 用量与对应�
 在插件市场（dshmarket）里搜索「Token 预算」一键安装，或在终端：
 
 ```sh
-# npm
-dsh plugin --profile <profile> add dsh-token-budget-live
-
-# GitHub（未发布 npm 包时）
 dsh plugin --profile <profile> add github:lonerJQ/dsh-token-budget-live
 ```
 
@@ -40,7 +36,7 @@ dsh plugin --profile <profile> add github:lonerJQ/dsh-token-budget-live
 
 ## 兼容性
 
-在 DeepSeek Harness `0.2.2-rc.1` 上验证。插件只使用宿主的 `webServer`、`sessionQuery`、`deepseekAccount`、`configEditor` 服务，不依赖其它 npm 包——二维码编码器已内置在 `vendor/`（MIT，见 `vendor/README.md`）。
+在 DeepSeek Harness `0.2.2-rc.1` 至 `0.2.2-rc.5` 上使用验证。插件只使用宿主的 `webServer`、`sessionQuery`、`deepseekAccount`、`configEditor` 服务，不依赖其它 npm 包——二维码编码器已内置在 `vendor/`（MIT，见 `vendor/README.md`）。
 
 ## 卸载
 
@@ -66,4 +62,4 @@ Shows token spend and money cost in a strip under the composer, plus account bal
 - Low balance opens the panel once and shows a top-up QR code; the threshold defaults to ¥3.
 - A burst warning blinks when the last 5 minutes cost at least 20× the previous hour's average, and clears itself after 2 minutes without new spend.
 
-Install from the dshmarket plugin market, or `dsh plugin --profile <profile> add dsh-token-budget-live` / `github:lonerJQ/dsh-token-budget-live`. Usage is read from this machine's session logs; the balance comes from the DeepSeek account already signed in here. The plugin makes no network requests of its own and writes nothing except its own config row. Verified on DeepSeek Harness `0.2.2-rc.1`. MIT licensed.
+Install from the dshmarket plugin market, or `dsh plugin --profile <profile> add github:lonerJQ/dsh-token-budget-live`. Usage is read from this machine's session logs; the balance comes from the DeepSeek account already signed in here. The plugin makes no network requests of its own and writes nothing except its own config row. Used on DeepSeek Harness `0.2.2-rc.1` through `0.2.2-rc.5`. MIT licensed.
